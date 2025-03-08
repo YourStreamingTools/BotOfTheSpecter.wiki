@@ -12,6 +12,6 @@ Enhance your Twitch experience with BotOfTheSpecter. This project provides a pow
 **Anyone**, take control of your channel, automate task, manage chat and track everything.
 
 ## Getting Started
-1. **Explore the Features**
-2. **Setup & Configuration**
-3. **Connecting to your channel**
+1. **[Explore the Features](https://github.com/YourStreamingTools/BotOfTheSpecter/wiki/Explore-the-Features)**
+2. **[Setup & Configuration](https://github.com/YourStreamingTools/BotOfTheSpecter/wiki/Setup-&-Configuration)**
+3. **[Connecting to your channel](https://github.com/YourStreamingTools/BotOfTheSpecter/wiki/Connecting-to-your-channel)**
