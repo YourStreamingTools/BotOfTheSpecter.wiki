@@ -101,7 +101,14 @@ BotOfTheSpecter can be configured in a few ways:
 
         Some examples are a universal shoutout command (!shoutout), universal lurking and unlurking commands (!lurk & !unlurk), making Twitch clips of your live stream via !clip, jokes with !joke translation with !translate as a few examples.
 
-        Also on this page, you can edit the usage level or permission settings. These options are: Everyone, Mods, VIPs, All Subscribers, Tier 1 Subscribers, Tier 2 Subscribers, Tier 3 Subscribers.
+        Also on this page, you can edit the usage level or permission settings. These options are:
+        *   Everyone
+        *   Mods
+        *   VIPs
+        *   All Subscribers
+        *   Tier 1 Subscribers
+        *   Tier 2 Subscribers
+        *   Tier 3 Subscribers
 
         These permissions will only allow those which match these permissions to use the built-in commands. So for example, the !shoutout command can be set to Mods only, the !lurk command is set to Everyone, and as an example from gfaUnDead !songrequest is set to All Subscribers. The options are endless. These are live updated, when you change this setting it's ready to go.
 
