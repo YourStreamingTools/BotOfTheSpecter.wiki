@@ -74,7 +74,7 @@ BotOfTheSpecter can be configured in a few ways:
 
         1.  Upload your MP3 audio file. Make sure the filename matches the user's lowercase username.
         2.  Start your streaming software and enable the overlay with audio before testing.
-        This can be done on our Dashbaord -> BotFunctions -> Walkon Audio
+        This can be done on our Dashbaord -> Bot Functions -> Walkon Audio
 
     *   ### Sound Alerts
         The next thing is sound alerts, every want custom channel point redeems to trigger sounds from users, this can be done from Dashboard -> Bot Functions -> Sound Alerts
@@ -95,3 +95,12 @@ BotOfTheSpecter can be configured in a few ways:
         2.  Make sure your rewards are created on Twitch and synced with Specter to see them in the dropdown.
         3.  Video alerts will play through Specter Overlays when the channel point is redeemed.
         4.  Start your streaming software and enable the overlay with video before testing.
+
+    *   ### Built-in commands
+        The next biggest thing the user needs to know about is the Built in commands - Dashboard -> Bot Settings -> Built-in Commands. This section lists all the internal commands that Specter has pre-built.
+
+        Some examples are a universal shoutout command (!shoutout), universal lurking and unlurking commands (!lurk & !unlurk), making Twitch clips of your live stream via !clip, jokes with !joke translation with !translate as a few examples.
+
+        Also on this page, you can edit the usage level or permission settings. These options are: Everyone, Mods, VIPs, All Subscribers, Tier 1 Subscribers, Tier 2 Subscribers, Tier 3 Subscribers. These permissions will only allow those which match these permissions to use the built-in commands. So for example, the !shoutout command can be set to Mods only, the !lurk command is set to Everyone, and as an example from gfaUnDead !songrequest is set to All Subscribers. The options are endless. These are live updated, when you change this setting it's ready to go.
+
+        We strongly recommend you leave the following commands to Mods only: "!addcommand" "!editcommand" and "!removecommand". These three commands are to either add, edit, or remove custom commands from the bot.
