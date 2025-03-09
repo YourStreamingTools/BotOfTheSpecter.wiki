@@ -356,3 +356,37 @@ BotOfTheSpecter can be configured in a few ways:
     * `!song` - See what's currently playing on your Spotify
     * `!songrequest [song title] [artist]` or `!sr [song title] [artist]` - Allow viewers to request songs
       * Example: `!songrequest Stick Season Noah Kahan`
+
+    ### Dashboard Profile
+    
+    To access your Specter dashboard profile settings, navigate to Dashboard -> Profile.
+    
+    **Account Information:**
+    
+    On this page, you can view:
+    
+    * When you joined the BotOfTheSpecter platform
+    * When you last signed into the dashboard
+    * What timezone is set for your channel
+    * What location we have configured for weather events (used by the `!weather` command)
+    
+    **API Key Management:**
+    
+    Your API key is displayed on this page and is used for all integrations, including our API and Websocket server access. If your key is compromised, you can regenerate it here.
+    
+    > **⚠️ Warning**: Regenerating your API Key will require a restart of the entire system, including the Twitch Chat Bot, Discord Bot, and Stream Overlays. Please ensure you go back to the dashboard to restart them after regenerating your key.
+    
+    **Heart Rate Integration:**
+    
+    If you use HypeRate.io for heart rate monitoring, you can set up the Heart Rate Code on this page. This enables the `!heartrate` command in your chat, allowing viewers to see your current heart rate during streams.
+    
+    **Storage Usage:**
+    
+    Your profile shows the total storage used by your account for uploaded files (audio, video, etc.). Maximum storage depends on your premium status:
+    
+    * Standard: 2MB
+    * Premium tiers: 5MB, 10MB, or 20MB
+    
+    To check your premium status and available features, visit Dashboard -> Premium.
+    
+    This completes the basic setup and configuration of BotOfTheSpecter for your Twitch channel. For more specialized features or troubleshooting, please visit our Discord server or contact support.
