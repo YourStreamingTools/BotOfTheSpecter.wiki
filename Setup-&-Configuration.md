@@ -134,3 +134,65 @@ BotOfTheSpecter can be configured in a few ways:
     The options are endless. These are live updated, when you change this setting it's ready to go.
 
     We strongly recommend you leave the following commands to Mods only: `!addcommand` `!editcommand` and `!removecommand`. These three commands are to **add**, **edit** and **remove** custom commands from the bot.
+
+    ### Module Settings
+    
+    To configure specific module settings, navigate to Dashboard -> Bot Settings -> Module Settings. This page allows you to customize how certain bot features function in your channel.
+    
+    On this page, you can:
+    
+    * **Joke Blacklist**: Control which joke categories are blocked in your channel. This helps ensure that the jokes the bot tells are appropriate for your audience and channel theme.
+    
+      You can choose one or more of these categories to block:
+      - Miscellaneous
+      - Coding
+      - Development
+      - Halloween
+      - Pun
+      - NSFW
+      - Religious
+      - Political
+      - Racist
+      - Sexist
+      - Dark
+      - Explicit
+      
+      Any category selected here will not be allowed to be posted by the bot when using the joke command.
+    
+    * **Custom Welcome Messages**: Set up personalized welcome messages for chatters. This adds a nice touch when viewers join your stream.
+    
+      You can set different welcome messages for various user types in your channel:
+      
+      > **Info**: You can use the (user) variable in any welcome message. It will be replaced with the username of the user entering the chat.
+      
+      - **Default New Member Welcome Message**:  
+        `(user) is new to the community, let's give them a warm welcome!`
+      
+      - **Default Returning Member Welcome Message**:  
+        `Welcome back (user), glad to see you again!`
+      
+      - **Default New VIP Welcome Message**:  
+        `ATTENTION! A very important person has entered the chat, welcome (user)`
+      
+      - **Default Returning VIP Welcome Message**:  
+        `ATTENTION! A very important person has entered the chat, welcome (user)`
+      
+      - **Default New Mod Welcome Message**:  
+        `MOD ON DUTY! Welcome in (user), the power of the sword has increased!`
+      
+      - **Default Returning Mod Welcome Message**:  
+        `MOD ON DUTY! Welcome in (user), the power of the sword has increased!`
+      
+      There is also an **Enable welcome messages** checkbox which controls whether any welcome messages are posted in chat. This setting is global - when enabled, appropriate welcome messages will be posted for users as they enter chat; when disabled, no welcome messages will be posted regardless of user type. This gives you control over when you want welcome messages to appear in your stream.
+    
+    * **Twitch Alerts** (coming soon): Configuration for Twitch notification alerts will be available in a future update.
+      
+      Twitch Alert sounds will let you set up audio notifications for key Twitch events:
+      - **Followers**: Play a sound when someone follows your channel
+      - **Cheers**: Play a sound when someone cheers with bits
+      - **Subscriptions**: Play a sound when someone subscribes to your channel
+      - **Raids**: Play a sound when someone raids your channel
+      
+      Unlike the Sound Alerts feature (which is triggered by channel point redemptions), these Twitch Alerts will automatically play when their corresponding Twitch events occur. This gives your stream's key moments consistent audio cues that enhance the viewer experience.
+    
+    These settings allow you to further customize how Specter interacts with your community and ensure it matches your channel's tone and content guidelines.
