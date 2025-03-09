@@ -328,8 +328,8 @@ You can also configure a Discord voice channel to dynamically display your Twitc
 
 You can customize the text displayed in the voice channel name to indicate your stream status:
 
-*   **Online Text:** Enter the text to display when you are live on Twitch. *(Example: "🔴 LIVE on Twitch")*
-*   **Offline Text:** Enter the text to display when you are offline. *(Example: "⚫ Offline on Twitch")*
+*   **Online Text:** Enter the text to display when you are live on Twitch. *(Example: "🟢 LIVE on Twitch")*
+*   **Offline Text:** Enter the text to display when you are offline. *(Example: "🔴 Offline on Twitch")*
 
 With this feature, the designated Discord voice channel will act as a live status indicator, showing your "Online Text" with a green dot when you are live and your "Offline Text" with a red dot when you are offline. This provides a clear visual status for your Discord community.
 
