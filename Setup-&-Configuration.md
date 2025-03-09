@@ -196,3 +196,17 @@ BotOfTheSpecter can be configured in a few ways:
       Unlike the Sound Alerts feature (which is triggered by channel point redemptions), these Twitch Alerts will automatically play when their corresponding Twitch events occur. This gives your stream's key moments consistent audio cues that enhance the viewer experience.
     
     These settings allow you to further customize how Specter interacts with your community and ensure it matches your channel's tone and content guidelines.
+
+    ### Chat Protection
+    
+    To manage chat protection features, navigate to Dashboard -> Bot Settings -> Chat Protection. These settings help you control what types of content can be shared in your chat.
+    
+    * **Enable URL Blocking**: When enabled, this feature allows you to control which URLs can and cannot be shared in your Twitch chat.
+    
+    * **Whitelist Links**: Adding links to the whitelist allows them to be shared freely in your Twitch chat, regardless of any URL-blocking settings enabled for general link sharing. Whitelisted links are exempt from any automatic deletion, ensuring that trusted sources or specific links you approve can always appear in chat.
+    
+      This is particularly useful for allowing links to community resources, your own websites, or trusted external platforms, providing your viewers with easy access to valuable information while maintaining strict control over unapproved content.
+    
+    * **Blacklist Links**: Any link added to the blacklist will be permanently banned from appearing in your Twitch chat. Blacklisted links will be automatically detected and deleted by the Twitch bot without further intervention. This feature is invaluable for blocking spam, harmful, or distracting links that might detract from the viewer experience or violate chat guidelines.
+    
+      Blacklisting provides an additional layer of security, helping to prevent phishing attempts, unwanted advertisements, or disruptive content from appearing. By curating this list, you maintain a safe, respectful, and distraction-free environment for your community.
