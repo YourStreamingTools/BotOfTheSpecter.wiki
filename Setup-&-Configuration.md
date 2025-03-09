@@ -36,7 +36,7 @@ BotOfTheSpecter can be configured in a few ways:
             *   Enable and disable the message which will respectfully agree to either post = enable / not post = disabled
         *   And if you wish to remove the message completely from the system you can select it and click remove message
     *   ### Bot Point System
-        Another great configuration is the internal bot point system for chat games, this can be done on the Dashboard -> Bot Functions -> Bot Point System.
+        To configure the internal bot point system for chat games, navigate to the Dashboard -> Bot Functions -> Bot Point System.
         *   To configure the bot point system, click the settings button on the page. This will bring up a settings form where you can change the following:
             *   Points name: Set the name of your channel's points (e.g., "SpecterBucks", "Coins", etc.).
             *   Points earned per chat message: Set how many points users earn for sending chat messages.
@@ -47,7 +47,7 @@ BotOfTheSpecter can be configured in a few ways:
             *   Subscriber multiplier: Set a multiplier for points earned by subscribers. This will multiply all point values for users that are subscribed to your channel.
             *   Excluding users: Specify which users should never earn points in your channel. By default, "BotOfTheSpecter" and your Twitch account are excluded because the bot will never use the points it earns, and you have unlimited points as the streamer.
     *   ### Custom Commands
-        Another great configuration is custom commands, this can be done on the Dashboard -> Bot Functions -> Manage Custom Commands. Custom commands allow you to create custom commands that trigger specific actions or messages in your chat. For example, you can create a command called "!youtube" that provides a link to your YouTube channel.
+        To configure custom commands, navigate to the Dashboard -> Bot Functions -> Manage Custom Commands. Custom commands allow you to create custom commands that trigger specific actions or messages in your chat. For example, you can create a command called "!youtube" that provides a link to your YouTube channel.
 
     When creating custom commands, you can also use custom variables. A few examples of these are:
 
@@ -65,10 +65,10 @@ BotOfTheSpecter can be configured in a few ways:
         *   Example:
             *   There are (daysuntil.2025-12-25) days until Christmas.
         *   In Twitch Chat:
-            *   "There are 75 days until Christmas."
+            *   "There are 289 days until Christmas."
 
     *   ### Walkons
-        Another configuration the user can do is Walkons. This feature is a strong feature that you may have never seen on twitch before, we were the first to do it. You can upload audio files (MP3) to the system and when the user talks for the first time per stream their walk-on audio file will play if there is one for them.
+        To configure Walkons, which is a feature that you may have never seen on twitch before, we were the first to do it. You can upload audio files (MP3) to the system and when the user talks for the first time per stream their walk-on audio file will play if there is one for them.
 
         Setting up Audio Walkons:
 
