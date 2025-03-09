@@ -123,12 +123,12 @@ BotOfTheSpecter can be configured in a few ways:
     *   Tier 2 Subscribers
     *   Tier 3 Subscribers
 
-    These permissions determine who can use each built-in command. You can set different permission levels for each command, allowing you to tailor the bot's functionality to your community's needs. For example:
+    These permissions will only allow those which match these permissions to use the built-in commands. So for example:
 
-    *   `!shoutout`: can be set to **Mods only**. This ensures that only your moderators can use the shoutout command, preventing misuse.
-    *   `!lurk`: is set to **Everyone**. This allows all viewers to use the lurk command, making it easy for them to indicate when they are lurking.
-    *   `!songrequest`: can be set to **All Subscribers**. For instance, gfaUnDead might use this setting to allow only subscribers to request songs, providing a perk for their paying members.
+    *   `!shoutout` command can be set to **Mods only**
+    *   `!lurk` command is set to **Everyone**
+    *   `!songrequest` is set to **All Subscribers**
 
-    The options are endless, and the settings are live updated, so any changes you make will take effect immediately.
+    The options are endless and live updated, when you change this setting it's ready to go.
 
     We strongly recommend you leave the following commands to Mods only: "!addcommand" "!editcommand" and "!removecommand". These three commands are to either add, edit, or remove custom commands from the bot. Specter is designed to be user first, so if you wish to still change these settings, you can.
