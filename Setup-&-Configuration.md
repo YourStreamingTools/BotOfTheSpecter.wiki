@@ -209,30 +209,28 @@ BotOfTheSpecter can be configured in a few ways:
     
     * **Blacklist Links**: Any link added to the blacklist will be permanently banned from appearing in your Twitch chat. Blacklisted links will be automatically detected and deleted by the Twitch bot without further intervention. This feature is invaluable for blocking spam, harmful, or distracting links that might detract from the viewer experience or violate chat guidelines.
     
-      Blacklisting provides an additional layer of security, helping to prevent phishing attempts, unwanted advertisements, or disruptive content from appearing. By curating this list, you maintain a safe, respectful, and distraction-free environment for your community.
+      Blacklisting provides an additional layer of security, helping to prevent phishing attempts, unwanted advertisements, or disruptive content from appearing in your chat. By maintaining this list, you create a safer, more respectful, and distraction-free environment for your community.
 
     ### Subathon Timer
     
-    To configure your Subathon Timer, navigate to Dashboard -> Bot Functions -> Subathon Settings. This feature allows you to run a timer that can be extended by viewer interactions.
+    To set up your Subathon Timer (a countdown timer that extends when viewers interact with your stream), navigate to Dashboard -> Bot Functions -> Subathon Settings.
     
-    **Subathon Time: Work in Progress!**
+    **Subathon Timer: Feature Update in Progress**
 
-    We're still fine-tuning the donation feature for adding time to your subathon. In the meantime, you can easily add time with a quick command.
+    We're currently improving the donation feature that adds time to your subathon. While we complete this work, you can easily add time manually using a simple command:
 
-    Here's how:
-
-    * Type `!subathon addtime [minutes]` in chat.
-    * For example: `!subathon addtime 10` (adds 10 minutes).
+    * Enter `!subathon addtime [minutes]` in your chat
+    * Example: Type `!subathon addtime 10` to add 10 minutes to the timer
     
-    We'll keep you updated on the donation feature. Thanks for your patience!
+    We'll notify you when the donation feature is ready. Thank you for your patience!
 
-    **Configuration Settings:**
+    **Configuration Options:**
 
     * **Starting Minutes**: 60  
-      This is the default starting time (in minutes) for the subathon timer when it begins. It indicates how long the subathon will run before any additional time is added. The default value is 60 minutes.
+      Sets the initial duration of your subathon timer in minutes. When you first start the timer, it will begin counting down from this value (default is 60 minutes).
 
     * **Cheer Add**: 5  
-      The number of minutes added to the subathon for each cheer received (per 100 bits). Default is 5 minutes.
+      Specifies how many minutes are automatically added to the timer when a viewer cheers. For every 100 bits received, the timer extends by this many minutes (default is 5 minutes per 100 bits).
 
     * **Tier 1 Subscription**: 10  
       The number of minutes added for each Tier 1 subscription received.
