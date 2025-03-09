@@ -133,4 +133,4 @@ BotOfTheSpecter can be configured in a few ways:
     
     The options are endless. These are live updated, when you change this setting it's ready to go.
 
-    We strongly recommend you leave the following commands to Mods only: `!addcommand` `!editcommand` and `!removecommand`. These three commands are to either add, edit, or remove custom commands from the bot.
+    We strongly recommend you leave the following commands to Mods only: `!addcommand` `!editcommand` and `!removecommand`. These three commands are to **add**, **edit** and **remove** custom commands from the bot.
