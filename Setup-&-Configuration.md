@@ -382,11 +382,11 @@ BotOfTheSpecter can be configured in a few ways:
     
     **Storage Usage:**
     
-    Your profile shows the total storage used by your account for uploaded files (audio, video, etc.). Maximum storage depends on your premium status:
+    Your profile displays the total storage used by your uploaded files (audio, video, etc.). The maximum storage allocation depends on your subscription level:
     
     * Standard: 2MB
-    * Premium tiers: 5MB, 10MB, or 20MB
+    * Premium tiers: 5MB, 10MB, or 20MB (varies by tier)
     
-    To check your premium status and available features, visit Dashboard -> Premium.
+    To view your current premium status and available features, navigate to Dashboard -> Premium.
     
-    This completes the basic setup and configuration of BotOfTheSpecter for your Twitch channel. For more specialized features or troubleshooting, please visit our Discord server or contact support.
+    This completes the basic setup and configuration of BotOfTheSpecter for your Twitch channel. If you require assistance with specialized features or encounter any issues, please visit our Discord server.
