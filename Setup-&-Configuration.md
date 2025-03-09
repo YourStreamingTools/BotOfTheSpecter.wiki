@@ -112,7 +112,12 @@ BotOfTheSpecter can be configured in a few ways:
 
     Specter has a number of built-in commands that can be configured. To view these commands, navigate to Dashboard -> Bot Settings -> Built-in Commands. This section lists all the internal commands that Specter has pre-built.
 
-    Some examples are a universal shoutout command `!shoutout`, universal lurking and unlurking commands `!lurk` & `!unlurk`, making Twitch clips of your live stream via `!clip`, jokes with `!joke` translation with `!translate` as a few examples.
+    Some examples are:
+    *   `!shoutout` - A universal shoutout command.
+    *   `!lurk` & `!unlurk` - Universal lurking and unlurking commands.
+    *   `!clip` - Makes Twitch clips of your live stream.
+    *   `!joke` - Tells jokes.
+    *   `!translate` - Translates text.
 
     Also on this page, you can edit the usage level or permission settings. These options are:
 
