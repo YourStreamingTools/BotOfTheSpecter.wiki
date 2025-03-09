@@ -325,3 +325,34 @@ BotOfTheSpecter can be configured in a few ways:
     5. Once you've entered the URL, click the **Update** button.
     
     That's it! Your Ko-Fi account is now integrated with Specter.
+
+    ### Spotify Music Integration
+    
+    To link your Spotify account with BotOfTheSpecter and enjoy music integration features, navigate to Dashboard -> Bot Integrations -> Link Spotify.
+    
+    **Request Access Process:**
+    
+    Due to Spotify API limitations, BotOfTheSpecter can only connect with a limited number of Spotify accounts (25 total). The dashboard will display how many slots are currently available. To request access:
+    
+    1. Send an email to **admin@botofthespecter.com** using the email address associated with your Spotify account
+    2. In the body of the email, only include your Twitch username
+    3. This is an automated process and typically takes less than 24 hours
+    4. If you can't link your account after 24 hours, please contact support on the BotOfTheSpecter Discord server
+    
+    **After Successful Linking:**
+    
+    Once your Spotify account is successfully linked, you'll see a confirmation message:
+    
+    > "Spotify Connected! Your Spotify account is linked and ready to go. Rock on!"
+    
+    **Important Steps After Linking:**
+    
+    1. **First-time Setup**: If this is your first time linking, restart the bot so it recognizes the new connection.
+    
+    2. **Troubleshooting**: If the bot doesn't respond to music commands, return to the Link Spotify page to verify you're still connected. If not, relink your account and restart the bot.
+    
+    **Available Commands:**
+    
+    * `!song` - See what's currently playing on your Spotify
+    * `!songrequest [song title] [artist]` or `!sr [song title] [artist]` - Allow viewers to request songs
+      * Example: `!songrequest Stick Season Noah Kahan`
