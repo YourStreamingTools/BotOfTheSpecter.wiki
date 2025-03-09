@@ -210,3 +210,35 @@ BotOfTheSpecter can be configured in a few ways:
     * **Blacklist Links**: Any link added to the blacklist will be permanently banned from appearing in your Twitch chat. Blacklisted links will be automatically detected and deleted by the Twitch bot without further intervention. This feature is invaluable for blocking spam, harmful, or distracting links that might detract from the viewer experience or violate chat guidelines.
     
       Blacklisting provides an additional layer of security, helping to prevent phishing attempts, unwanted advertisements, or disruptive content from appearing. By curating this list, you maintain a safe, respectful, and distraction-free environment for your community.
+
+    ### Subathon Timer
+    
+    To configure your Subathon Timer, navigate to Dashboard -> Bot Functions -> Subathon Timer. This feature allows you to run a timer that can be extended by viewer interactions.
+    
+    **Subathon Time: Work in Progress!**
+
+    We're still fine-tuning the donation feature for adding time to your subathon. In the meantime, you can easily add time with a quick command.
+
+    Here's how:
+
+    * Type `!subathon addtime [minutes]` in chat.
+    * For example: `!subathon addtime 10` (adds 10 minutes).
+    
+    We'll keep you updated on the donation feature. Thanks for your patience!
+
+    **Configuration Settings:**
+
+    * **Starting Minutes**: 60  
+      This is the default starting time (in minutes) for the subathon timer when it begins. It indicates how long the subathon will run before any additional time is added. The default value is 60 minutes.
+
+    * **Cheer Add**: 5  
+      The number of minutes added to the subathon for each cheer received (per 100 bits). Default is 5 minutes.
+
+    * **Tier 1 Subscription**: 10  
+      The number of minutes added for each Tier 1 subscription received.
+
+    * **Tier 2 Subscription**: 20  
+      The number of minutes added for each Tier 2 subscription received.
+
+    * **Tier 3 Subscription**: 30  
+      The number of minutes added for each Tier 3 subscription received.
