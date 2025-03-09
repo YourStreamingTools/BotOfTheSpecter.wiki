@@ -288,3 +288,40 @@ BotOfTheSpecter can be configured in a few ways:
     * **Offline Text**: Text to display when you're not streaming (e.g., "I'm offline on Twitch")
     
     This feature acts as a status indicator in your Discord server - the voice channel will display your custom text with a green dot when you're live and a red dot when you're offline, giving your Discord members a quick visual cue about your streaming status.
+
+    ### Fourthwall Integration
+    
+    To integrate Specter with your Fourthwall account for tracking purchases and donations, navigate to Dashboard -> Bot Integrations -> Fourthwall Integration.
+    
+    **Setup Steps:**
+    
+    1. Login to your Fourthwall admin dashboard.
+    2. On the left-hand menu, click **Settings**.
+    3. In the Site Settings page, find and click the **For developers** link.
+    4. Click **Create webhook** in the webhooks section.
+    5. In the URL field, enter:  
+       `https://api.botofthespecter.com/fourthwall?api_key=`  
+       Make sure to append your API key, which can be found on the Profile page of the BotOfTheSpecter dashboard.
+    6. From the "Add Event" list, choose any or all of the following events:
+       - Order placed
+       - Gift purchase
+       - Donation
+       - Subscription purchased
+    
+    That's it! Your Fourthwall account is now integrated with Specter.
+
+    ### Ko-Fi Integration
+    
+    To integrate Specter with your Ko-Fi account for tracking donations and support, navigate to Dashboard -> Bot Integrations -> Ko-fi Integration.
+    
+    **Setup Steps:**
+    
+    1. Log into your Ko-Fi account.
+    2. When the manage page loads, on the left-hand side, under **Stream Alerts**, click the three dots where it says **More**.
+    3. In the "More" section, click the **API** option.
+    4. In the webhook URL field, enter:  
+       `https://api.botofthespecter.com/kofi?api_key=`  
+       Make sure to append your API key, which can be found on the Profile page of the BotOfTheSpecter dashboard.
+    5. Once you've entered the URL, click the **Update** button.
+    
+    That's it! Your Ko-Fi account is now integrated with Specter.
