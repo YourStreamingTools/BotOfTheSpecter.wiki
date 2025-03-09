@@ -47,7 +47,7 @@ BotOfTheSpecter can be configured in a few ways:
             *   Subscriber multiplier: Set a multiplier for points earned by subscribers. This will multiply all point values for users that are subscribed to your channel.
             *   Excluding users: Specify which users should never earn points in your channel. By default, "BotOfTheSpecter" and your Twitch account are excluded because the bot will never use the points it earns, and you have unlimited points as the streamer.
     *   ### Custom Commands
-        Another great configuration is custom commands, this can be done on the Dashboard -> Bot Functions -> Manage Custom Commands. These custom commands can be anything the user wishes to have put into chat via a command trigger, for example everyone needs to know how to view your videos on youtube, so a custom command called "!youtube" can be added here.
+        Another great configuration is custom commands, this can be done on the Dashboard -> Bot Functions -> Manage Custom Commands. Custom commands allow you to create custom commands that trigger specific actions or messages in your chat. For example, you can create a command called "!youtube" that provides a link to your YouTube channel.
 
     When creating custom commands, you can also use custom variables. A few examples of these are:
 
