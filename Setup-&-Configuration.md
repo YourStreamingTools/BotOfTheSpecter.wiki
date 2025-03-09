@@ -24,8 +24,8 @@ BotOfTheSpecter can be configured in a few ways:
     The following are recommended to be done before you start streaming and you're using Specter for the first time.
 
     *   A great first configuration step is to set up timed messages. You can do this by navigating to the Dashboard -> Bot Functions -> Timed Chat Messages.
-        *   You can set the message to be sent to chat.
         *   The way our timed messages work at the time of writing is the following:
+            *   Message - Set what the bot sends to chat.
             *   Interval - Minutes between 5-60 (a min of 5 minutes and a max of 60 minutes)
             *   Chat Lines: Trigger the timer only after X amount of messages being sent in your chat, min of 5 chat messages
         *   If you wish to edit a timed message that you have already created you may:
