@@ -18,4 +18,5 @@ BotOfTheSpecter is a comprehensive Twitch chat bot designed to enhance your stre
 1.  **[Explore the Features](./Explore-the-Features)**
 2.  **[Setup & Configuration](./Setup-&-Configuration)**
 3.  **[Connecting to your channel](./Connecting-to-your-channel)**
+
 **[Explore our Custom API](./Custom-API.md)**
