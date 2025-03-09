@@ -131,4 +131,4 @@ BotOfTheSpecter can be configured in a few ways:
 
     The options are endless, and the settings are live updated, so any changes you make will take effect immediately.
 
-    **We strongly recommend you leave the following commands to Mods only:** `!addcommand`, `!editcommand`, and `!removecommand`. These commands allow you to add, edit, or remove custom commands from the bot. Specter is designed to be user-first, so if you still wish to change these settings, you can.
+    We strongly recommend you leave the following commands to Mods only: "!addcommand" "!editcommand" and "!removecommand". These three commands are to either add, edit, or remove custom commands from the bot. Specter is designed to be user first, so if you wish to still change these settings, you can.
