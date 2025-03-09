@@ -213,7 +213,7 @@ BotOfTheSpecter can be configured in a few ways:
 
     ### Subathon Timer
     
-    To configure your Subathon Timer, navigate to Dashboard -> Bot Functions -> Subathon Timer. This feature allows you to run a timer that can be extended by viewer interactions.
+    To configure your Subathon Timer, navigate to Dashboard -> Bot Functions -> Subathon Settings. This feature allows you to run a timer that can be extended by viewer interactions.
     
     **Subathon Time: Work in Progress!**
 
