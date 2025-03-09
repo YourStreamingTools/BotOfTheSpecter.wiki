@@ -240,3 +240,51 @@ BotOfTheSpecter can be configured in a few ways:
 
     * **Tier 3 Subscription**: 30  
       The number of minutes added for each Tier 3 subscription received.
+
+    ### Discord Bot Integration
+    
+    To set up Discord integration with your Twitch channel, navigate to Dashboard -> Bot Integrations -> Discord Bot.
+    
+    **Setup Process:**
+    
+    1. **Link Discord Account**: First, you need to link your Discord account with the BotOfTheSpecter website.
+    
+    2. **Access Integration Settings**: After linking your account, the Discord integration settings will become available.
+    
+    3. **Invite the Bot**: If you have a Discord server, you can invite the Discord bot to your server using the provided invite link.
+    
+    **Webhook Configuration:**
+    
+    Once the bot is on your server, you can set up three different webhook URLs (each must be a separate URL):
+    
+    * **Twitch Logs**: This webhook posts events from your Twitch channel to your Discord server, including:
+      - New followers
+      - Cheers (bits)
+      - Subscriptions
+      - Raids
+    
+    * **Mod Logs**: This webhook tracks moderation actions in your Twitch chat, such as:
+      - Timeouts
+      - Bans
+    
+    * **Live Notice**: This webhook sends a notification message to your Discord server whenever you go live on Twitch, alerting your community members that your stream has started.
+    
+    These integrations help keep your Discord community informed about your streaming activity and provide useful moderation tools to help manage your Twitch community.
+
+    **Discord Voice Channel Status:**
+    
+    You can also configure a voice channel to show your live status:
+    
+    * **Live Channel ID**: Enter the Channel ID of the voice channel you wish to update with your live status. This is the channel that will change its name based on your streaming status.
+    
+    * **Guild ID**: Enter your Discord Server/Guild ID. This identifies which Discord server contains the voice channel you want to update.
+    
+    **Set Discord Channel Text:**
+    
+    Customize the text that appears on the voice channel based on your streaming status:
+    
+    * **Online Text**: Text to display when you're live (e.g., "I'm live on Twitch")
+    
+    * **Offline Text**: Text to display when you're not streaming (e.g., "I'm offline on Twitch")
+    
+    This feature acts as a status indicator in your Discord server - the voice channel will display your custom text with a green dot when you're live and a red dot when you're offline, giving your Discord members a quick visual cue about your streaming status.
