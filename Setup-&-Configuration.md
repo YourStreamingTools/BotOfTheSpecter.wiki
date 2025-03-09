@@ -35,15 +35,15 @@ BotOfTheSpecter can be configured in a few ways:
             *   Enable and disable the message which will respectfully agree to either post = enable / not post = disabled
         *   And if you wish to remove the message completely from the system you can select it and click remove message
     *   Another great configuration is the internal bot point system for chat games, this can be done on the Dashboard -> Bot Functions -> Bot Point System.
-        *   If the user wishes to edit this, they can click the settings button on the page which brings up the setting forum. The setting which they may change is the following:
-            *   Points name
-            *   Points earned per chat message
-            *   Points earned for following the channel
-            *   Points earned for subscribing to the channel
-            *   Points earned per cheer sent
-            *   Points earned per raid viewer (raider view means the following, someone raids your channel and they raid in with 12 people, each point is earned is point x 12 as an example 10 x 12 = 120points for the user that raided in)
-            *   Subscriber multiplier: if users are subscribed to your channel each set of these points can be set on a multiplier.
-            *   Excluding users: which users should never earn points in your channel, by default, "BotOfTheSpecter" and your twitch account is excluded as the bot will never use the points it earns and you always have unlimited as an override so you don't need to earn anything either.
+        *   To configure the bot point system, click the settings button on the page. This will bring up a settings form where you can change the following:
+            *   Points name: Set the name of your channel's points (e.g., "SpecterBucks", "Coins", etc.).
+            *   Points earned per chat message: Set how many points users earn for sending chat messages.
+            *   Points earned for following the channel: Set how many points users earn for following your channel.
+            *   Points earned for subscribing to the channel: Set how many points users earn for subscribing to your channel.
+            *   Points earned per cheer sent: Set how many points users earn for each cheer they send.
+            *   Points earned per raid viewer: This is how many points are earned per viewer that joins your channel during a raid. For example, if someone raids your channel with 12 people, each point earned is multiplied by 12 (e.g., 10 points x 12 viewers = 120 points for the user that raided).
+            *   Subscriber multiplier: Set a multiplier for points earned by subscribers. This will multiply all point values for users that are subscribed to your channel.
+            *   Excluding users: Specify which users should never earn points in your channel. By default, "BotOfTheSpecter" and your Twitch account are excluded because the bot will never use the points it earns, and you have unlimited points as the streamer.
     *   Another great configuration is custom commands, this can be done on the Dashboard -> Bot Functions -> Manage Custom Commands. These custom commands can be anything the user wishes to have put into chat via a command trigger, for example everyone needs to know how to view your videos on youtube, so a custom command called "!youtube" can be added here.
 
     When creating custom commands, you can also use custom variables. A few examples of these are:
