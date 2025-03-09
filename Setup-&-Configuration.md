@@ -29,10 +29,10 @@ BotOfTheSpecter can be configured in a few ways:
             *   Interval - Minutes between 5-60 (a min of 5 minutes and a max of 60 minutes)
             *   Chat Lines: Trigger the timer only after X amount of messages being sent in your chat, min of 5 chat messages
         *   If you wish to edit a timed message that you have already created you may:
-            *   Enable and disable the message which will respectfully agree to either post = enable / not post = disabled
-            *   Change the message to send
-            *   Change the Chat Lines
             *   Change the Interval time.
+            *   Change the Chat Lines
+            *   Change the message to send
+            *   Enable and disable the message which will respectfully agree to either post = enable / not post = disabled
         *   And if you wish to remove the message completely from the system you can select it and click remove message
     *   Another great configuration is the internal bot point system for chat games, this can be done on the Dashboard -> Bot Functions -> Bot Point System.
     *   Another great configuration is custom commands, this can be done on the Dashboard -> Bot Functions -> Manage Custom Commands. These custom commands can be anything the user wishes to have put into chat via a command trigger, for example everyone needs to know how to view your videos on youtube, so a custom command called "!youtube" can be added here.
