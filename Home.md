@@ -18,9 +18,3 @@ BotOfTheSpecter is a comprehensive Twitch chat bot designed to enhance your stre
 1.  **[Explore the Features](https://github.com/YourStreamingTools/BotOfTheSpecter/wiki/Explore-the-Features)**
 2.  **[Setup & Configuration](https://github.com/YourStreamingTools/BotOfTheSpecter/wiki/Setup-&-Configuration)**
 3.  **[Connecting to your channel](https://github.com/YourStreamingTools/BotOfTheSpecter/wiki/Connecting-to-your-channel)**
-
-## Support BotOfTheSpecter
-
-BotOfTheSpecter is primarily free and open-source, with additional premium features available through a Twitch Subscription. By subscribing, you support ongoing development while gaining access to enhanced functionality, including increased storage capacity and advanced integration options.
-
-[Join our Discord for Support](https://discord.gg/ANwEkpauHJ)
