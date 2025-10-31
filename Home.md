@@ -1,22 +1,9 @@
-# Welcome to the BotOfTheSpecter Wiki!
+# BotOfTheSpecter Documentation Moved
 
-BotOfTheSpecter is a comprehensive Twitch chat bot designed to enhance your streaming experience. This versatile bot provides a wide range of features including chat moderation tools, viewer engagement analytics, customizable commands, and integration with various streaming platforms. It's your all-in-one solution for creating a more engaging and well-managed Twitch channel.
+The BotOfTheSpecter documentation and help pages have moved to a centralized help site. For the most up-to-date guides, setup instructions, and reference materials, please visit:
 
-## Key Features
+[BotOfTheSpecter Help — https://help.botofthespecter.com](https://help.botofthespecter.com)
 
-*   **Advanced Moderation**: Keep your chat safe and welcoming with customizable automatic moderation tools, including URL filtering and chat protection.
-*   **Community Insights**: Gain valuable information about your followers, subscribers, and VIPs to better understand your audience.
-*   **Custom Commands & Messages**: Create unique chat commands and timed messages to enhance viewer interaction and channel branding.
-*   **Stream Engagement Tools**: Celebrate subscriptions, Bits, and other viewer interactions with custom alerts and notifications.
-*   **Point System**: Engage viewers with a customizable channel currency system that rewards chat participation and support.
-*   **User-Friendly Dashboard**: Easily manage all bot settings and view important metrics through an intuitive web interface.
-*   **Comprehensive Activity Logs**: Access detailed records of bot actions, chat events, and viewer interactions.
-*   **Multi-Platform Integration**: Connect with Discord, Spotify, Ko-Fi, and other platforms to create a seamless streaming ecosystem.
+If you reached this repository looking for documentation, the help site above contains everything that used to be in this wiki and is actively maintained.
 
-## Getting Started
-
-1.  **[Explore the Features](./Explore-the-Features)**
-2.  **[Setup & Configuration](./Setup-&-Configuration)**
-3.  **[Connecting to your channel](./Connecting-to-your-channel)**
-
-**[Explore our Custom API](./Custom-API)**
+For repository-specific issues or contributions, please use the project's GitHub repository: https://github.com/YourStreamingTools/BotOfTheSpecter
